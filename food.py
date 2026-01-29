@@ -7,8 +7,9 @@
 import pygame as pg
 import random as rnd
 from colors import *
+from snake import *
 
-# block sizes
+# block sizes 
 BLOCK_SIZE       = 30
 BLOCK_SIZE_INNER = 20
 
